@@ -4,7 +4,7 @@
 ---
 
 **1. 设置log输出等级**  
-&nbsp;&nbsp;&nbsp;&nbsp; 在/proj_lib/sig_mesh/app_mesh.h文件中，设置 **TL_LOG_SEL_VAL**  宏定义，0xFFFFFFFF表示打开所有log输出，具体如下所示：  
+&nbsp;&nbsp;&nbsp;&nbsp; 在/proj_lib/sig_mesh/app_mesh.h文件中，设置 **TL_LOG_SEL_VAL**  宏定义，默认只打印用户级别的log信息，如果想打印所有log输出，则设置为0xFFFFFFFF，具体如下所示：  
 ```
 #define TL_LOG_SEL_VAL	(0xFFFFFFFF)
 ```
@@ -24,7 +24,13 @@
 ```
 #define BAUD_USE    SIMU_BAUD_115200
 ```  
-
+  
+**4. 添加log信息**  
+&nbsp;&nbsp;&nbsp;&nbsp; 在需要添加log信息的地方，加入下面类似的log输出。  
+```
+LOG_MSG_INFO(TL_LOG_USER,par,par_len,"the log you want to print:%d", par_len);
+```  
+  
 ### log输出效果
 ---
 &nbsp;&nbsp;&nbsp;&nbsp; 选择1款USB转串口工具（TTL电平），配合上位机的串口工具（例如友善串口调试助手），即可进行log打印。  
