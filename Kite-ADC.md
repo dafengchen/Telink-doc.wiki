@@ -13,7 +13,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp; 答：不支持。  
 
 #### 4. ADC的采样精度是多少？  
-&nbsp;&nbsp;&nbsp;&nbsp; 答：目前ADC的采样精度在+-100mv左右，在新版芯片中增加了ADC校准，采样精度可达 +-50 mv。  
+&nbsp;&nbsp;&nbsp;&nbsp; 答：目前ADC的采样精度在+-20mv左右。在新版芯片中增加了ADC校准，采样精度可达 +-10 mv以内。  
 
 ### 参考文档  
 ---  
